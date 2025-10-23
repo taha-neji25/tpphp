@@ -15,4 +15,14 @@ class WelcomeController extends Controller
     {
         return view('start_persons', ['nom' => $name, 'agep' => $age]);
     }
+
+    public function create()
+    {
+        return view('info');
+    }
+    
+    public function store(Request $req)
+    {
+        return view('afficheForm', compact('req'));
+    }
 }

@@ -20,3 +20,7 @@ Route::get('/start-view-{n?}', function ($n = "") {
 // Route::get('/activities', function () {
 //     return view('activities');
 // });
+
+Route::get('/user/create', [WelcomeController::class, 'create'])->name('user.create');
+
+Route::post('/user/store', [WelcomeController::class, 'store'])->name('user.store');
